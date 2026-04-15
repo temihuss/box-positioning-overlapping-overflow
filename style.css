@@ -1,0 +1,18 @@
+body {
+    background-color: rgb(137, 122, 122);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.box_models {
+    background-color: bisque;
+    width: 300px;
+    height: 30vh;
+    margin: 50px 20px;
+    border-radius: 0px 40% 40% 0px;
+    padding: 1.5rem;
+    border-left: 15px solid white;
+}
+
+span {
+    display: block;
+}
