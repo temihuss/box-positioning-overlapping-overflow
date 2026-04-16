@@ -1,6 +1,8 @@
 body {
     background-color: rgb(137, 122, 122);
     font-family: Verdana, Geneva, Tahoma, sans-serif;
+    height: 300vh;
+    margin: 0;
 }
 
 .box_models {
@@ -15,4 +17,85 @@ body {
 
 span {
     display: block;
+}
+
+.static {
+    background-color: rgb(22, 202, 130);
+    width: 100px;
+    height: 100px;
+    padding: 1rem;
+    border-radius: 10px;
+}
+
+.fixed {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: cornsilk;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0.5rem 1rem;
+    margin: 0;
+    z-index: 1;
+}
+
+
+
+.fixed a {
+    padding: 0 1rem;
+    text-decoration: none;
+    color: black;
+}
+
+.nav-links a:hover {
+    background-color: rgba(163, 106, 20, 0.612);
+}
+
+.positioning {
+    height: 200vh;
+}
+
+.relative {
+    background-color: brown;
+    height: 100px;
+    width: 100px;
+    padding: 0.5rem;
+    border-radius: 10px;
+    position: relative;
+    left: 20px;
+    top: 30px;
+    z-index: ;
+}
+
+.parent_box {
+    position: relative;
+    width: 200px;
+    height: 20vh;
+    border: 1px solid black;
+    margin: 2.5rem;
+}
+
+.absolute {
+    height: 100px;
+    width: 100px;
+    background-color: burlywood;
+    border-radius: 10px;
+    position: absolute;
+    top: 0;
+    left: 0;
+
+}
+
+.sticky {
+    height: 100px;
+    width: 100px;
+    background-color: rgba(165, 42, 42, 0.614);
+    border-radius: 10px;
+    float: right;
+    position: sticky;
+    margin-bottom: -500px;
+    bottom: 0;
 }
