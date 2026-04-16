@@ -5,6 +5,46 @@ body {
     margin: 0;
 }
 
+.float-elements {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 100px;
+}
+
+.overlapping {
+    margin: 3rem;
+    position: relative;
+
+}
+
+.overlapping div {
+    width: 150px;
+    height: 150px;
+}
+
+.box1 {
+    background-color: green;
+    position: relative;
+    z-index: 1;
+}
+
+.box2 {
+    background-color: yellow;
+    position: relative;
+    top: -130px;
+    left: 30px;
+    z-index: 2;
+}
+
+.box3 {
+    background-color: red;
+    position: relative;
+    top: -260px;
+    left: 60px;
+    z-index: 3;
+}
+
 .box_models {
     background-color: bisque;
     width: 300px;
@@ -17,6 +57,11 @@ body {
 
 span {
     display: block;
+}
+
+.positioning {
+    height: 200vh;
+    clear: left;
 }
 
 .static {
@@ -39,7 +84,7 @@ span {
 
     padding: 0.5rem 1rem;
     margin: 0;
-    z-index: 1;
+    z-index: 5;
 }
 
 
@@ -54,9 +99,7 @@ span {
     background-color: rgba(163, 106, 20, 0.612);
 }
 
-.positioning {
-    height: 200vh;
-}
+
 
 .relative {
     background-color: brown;
